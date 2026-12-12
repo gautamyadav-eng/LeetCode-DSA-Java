@@ -79,6 +79,7 @@ and time & space complexity analysis through consistent practice.
 | [0073-set-matrix-zeroes](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0169-majority-element) |
+| [0208-implement-trie-prefix-tree](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0496-next-greater-element-i) |
@@ -166,6 +167,7 @@ and time & space complexity analysis through consistent practice.
 | [0020-valid-parentheses](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0151-reverse-words-in-a-string) |
+| [0208-implement-trie-prefix-tree](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0387-first-unique-character-in-a-string) |
 ## Heap (Priority Queue)
@@ -212,6 +214,7 @@ and time & space complexity analysis through consistent practice.
 ## Design
 |  |
 | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0208-implement-trie-prefix-tree) |
 | [0225-implement-stack-using-queues](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0232-implement-queue-using-stacks) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -327,4 +330,8 @@ and time & space complexity analysis through consistent practice.
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0703-kth-largest-element-in-a-stream) |
+## Trie
+|  |
+| ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0208-implement-trie-prefix-tree) |
 <!---LeetCode Topics End-->
