@@ -54,6 +54,7 @@ and time & space complexity analysis through consistent practice.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0018-4sum) |
 | [0053-maximum-subarray](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0053-maximum-subarray) |
@@ -164,6 +165,7 @@ and time & space complexity analysis through consistent practice.
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0151-reverse-words-in-a-string) |
@@ -333,5 +335,6 @@ and time & space complexity analysis through consistent practice.
 ## Trie
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0208-implement-trie-prefix-tree) |
 <!---LeetCode Topics End-->
