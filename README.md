@@ -70,6 +70,7 @@ and time & space complexity analysis through consistent practice.
 | [0506-relative-ranks](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0506-relative-ranks) |
 | [0912-sort-an-array](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1046-last-stone-weight) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/2073-time-needed-to-buy-tickets) |
@@ -85,6 +86,7 @@ and time & space complexity analysis through consistent practice.
 | [0387-first-unique-character-in-a-string](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0496-next-greater-element-i) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [2965-find-missing-and-repeated-values](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/2965-find-missing-and-repeated-values) |
 ## Matrix
 |  |
@@ -141,6 +143,7 @@ and time & space complexity analysis through consistent practice.
 | ------- |
 | [0169-majority-element](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0387-first-unique-character-in-a-string) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -172,6 +175,7 @@ and time & space complexity analysis through consistent practice.
 | [0208-implement-trie-prefix-tree](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0387-first-unique-character-in-a-string) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
