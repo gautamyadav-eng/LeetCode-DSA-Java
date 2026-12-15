@@ -341,4 +341,8 @@ and time & space complexity analysis through consistent practice.
 | ------- |
 | [0014-longest-common-prefix](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0208-implement-trie-prefix-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
