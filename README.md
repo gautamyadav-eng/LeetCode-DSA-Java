@@ -280,6 +280,7 @@ and time & space complexity analysis through consistent practice.
 | [0783-minimum-distance-between-bst-nodes](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0897-increasing-order-search-tree](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0938-range-sum-of-bst) |
+| [1971-find-if-path-exists-in-graph](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -308,6 +309,7 @@ and time & space complexity analysis through consistent practice.
 | [0530-minimum-absolute-difference-in-bst](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [1971-find-if-path-exists-in-graph](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -345,4 +347,9 @@ and time & space complexity analysis through consistent practice.
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1791-find-center-of-star-graph) |
+| [1971-find-if-path-exists-in-graph](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1971-find-if-path-exists-in-graph) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
