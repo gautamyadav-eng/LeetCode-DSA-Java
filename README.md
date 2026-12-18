@@ -69,6 +69,7 @@ and time & space complexity analysis through consistent practice.
 | [0496-next-greater-element-i](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0496-next-greater-element-i) |
 | [0506-relative-ranks](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0506-relative-ranks) |
 | [0912-sort-an-array](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0912-sort-an-array) |
+| [0994-rotting-oranges](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1046-last-stone-weight) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -93,6 +94,7 @@ and time & space complexity analysis through consistent practice.
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0074-search-a-2d-matrix) |
+| [0994-rotting-oranges](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0994-rotting-oranges) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [2965-find-missing-and-repeated-values](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/2965-find-missing-and-repeated-values) |
 ## Two Pointers
@@ -309,6 +311,7 @@ and time & space complexity analysis through consistent practice.
 | [0530-minimum-absolute-difference-in-bst](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0994-rotting-oranges](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Search Tree
 |  |
