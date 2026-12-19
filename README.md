@@ -66,6 +66,7 @@ and time & space complexity analysis through consistent practice.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0169-majority-element) |
+| [0200-number-of-islands](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0200-number-of-islands) |
 | [0496-next-greater-element-i](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0496-next-greater-element-i) |
 | [0506-relative-ranks](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0506-relative-ranks) |
 | [0912-sort-an-array](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0912-sort-an-array) |
@@ -94,6 +95,7 @@ and time & space complexity analysis through consistent practice.
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0074-search-a-2d-matrix) |
+| [0200-number-of-islands](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0994-rotting-oranges) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [2965-find-missing-and-repeated-values](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/2965-find-missing-and-repeated-values) |
@@ -274,6 +276,7 @@ and time & space complexity analysis through consistent practice.
 | [0110-balanced-binary-tree](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0200-number-of-islands) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0543-diameter-of-binary-tree) |
@@ -308,6 +311,7 @@ and time & space complexity analysis through consistent practice.
 | ------- |
 | [0100-same-tree](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0101-symmetric-tree) |
+| [0200-number-of-islands](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0200-number-of-islands) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0783-minimum-distance-between-bst-nodes) |
@@ -354,5 +358,6 @@ and time & space complexity analysis through consistent practice.
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0200-number-of-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
