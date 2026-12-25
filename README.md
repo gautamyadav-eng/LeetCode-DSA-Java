@@ -285,6 +285,7 @@ and time & space complexity analysis through consistent practice.
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0684-redundant-connection](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0684-redundant-connection) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0802-find-eventual-safe-states](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0802-find-eventual-safe-states) |
 | [0897-increasing-order-search-tree](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0938-range-sum-of-bst) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1971-find-if-path-exists-in-graph) |
@@ -319,6 +320,7 @@ and time & space complexity analysis through consistent practice.
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0684-redundant-connection](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0684-redundant-connection) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0802-find-eventual-safe-states](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Search Tree
@@ -359,6 +361,7 @@ and time & space complexity analysis through consistent practice.
 | ------- |
 | [0207-course-schedule](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0207-course-schedule) |
 | [0684-redundant-connection](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0684-redundant-connection) |
+| [0802-find-eventual-safe-states](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0802-find-eventual-safe-states) |
 | [1791-find-center-of-star-graph](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
@@ -371,8 +374,17 @@ and time & space complexity analysis through consistent practice.
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0207-course-schedule) |
+| [0802-find-eventual-safe-states](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0802-find-eventual-safe-states) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0207-course-schedule) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
