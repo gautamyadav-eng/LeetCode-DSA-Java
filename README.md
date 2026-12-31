@@ -291,6 +291,7 @@ and time & space complexity analysis through consistent practice.
 | [0802-find-eventual-safe-states](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0802-find-eventual-safe-states) |
 | [0897-increasing-order-search-tree](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0938-range-sum-of-bst) |
+| [1192-critical-connections-in-a-network](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1192-critical-connections-in-a-network) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
@@ -367,6 +368,7 @@ and time & space complexity analysis through consistent practice.
 | [0684-redundant-connection](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0684-redundant-connection) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0802-find-eventual-safe-states) |
+| [1192-critical-connections-in-a-network](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1192-critical-connections-in-a-network) |
 | [1791-find-center-of-star-graph](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
@@ -396,4 +398,12 @@ and time & space complexity analysis through consistent practice.
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/0787-cheapest-flights-within-k-stops) |
+## Biconnected Component
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1192-critical-connections-in-a-network) |
+## Bridge (Graph)
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/gautamyadav-eng/LeetCode-DSA-Java/tree/master/1192-critical-connections-in-a-network) |
 <!---LeetCode Topics End-->
